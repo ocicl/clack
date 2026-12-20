@@ -4,7 +4,7 @@ Web server abstraction layer for Common Lisp
 
 |---------+--------------------------------------------------------------------------------------|
 | source  | git:https://github.com/fukamachi/clack.git                                           |
-| commit  | 89f6cc2                                                                              |
+| commit  | f525179                                                                              |
 | systems | clack clack-handler-hunchentoot clack-handler-wookie clack-socket clack-handler-toot |
 |---------+--------------------------------------------------------------------------------------|
  
